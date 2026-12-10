@@ -1,0 +1,12 @@
+C:\.NET\CrudProducts.Core\bin\Debug\net8.0\CrudProducts.Core.deps.json
+C:\.NET\CrudProducts.Core\bin\Debug\net8.0\CrudProducts.Core.dll
+C:\.NET\CrudProducts.Core\bin\Debug\net8.0\CrudProducts.Core.pdb
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\CrudProducts.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\CrudProducts.Core.AssemblyInfoInputs.cache
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\CrudProducts.Core.AssemblyInfo.cs
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\CrudProducts.Core.csproj.CoreCompileInputs.cache
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\CrudProducts.Core.dll
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\refint\CrudProducts.Core.dll
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\CrudProducts.Core.pdb
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\ref\CrudProducts.Core.dll
+C:\.NET\CrudProducts.Core\obj\Debug\net8.0\CrudProducts.Core.csproj.AssemblyReference.cache

@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\.NET\\CrudProducts.Api\\wwwroot\\images\\28eb75fa-18f3-4ae1-8791-4ffee61270ff.png",
+      "PackagePath": "staticwebassets\\images\\28eb75fa-18f3-4ae1-8791-4ffee61270ff.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.CrudProducts.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.CrudProducts.Api.props",
+      "PackagePath": "build\\CrudProducts.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.CrudProducts.Api.props",
+      "PackagePath": "buildMultiTargeting\\CrudProducts.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.CrudProducts.Api.props",
+      "PackagePath": "buildTransitive\\CrudProducts.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

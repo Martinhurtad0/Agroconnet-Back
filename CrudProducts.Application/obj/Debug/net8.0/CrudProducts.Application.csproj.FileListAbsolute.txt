@@ -1,0 +1,15 @@
+C:\.NET\CrudProducts.Application\bin\Debug\net8.0\CrudProducts.Application.deps.json
+C:\.NET\CrudProducts.Application\bin\Debug\net8.0\CrudProducts.Application.dll
+C:\.NET\CrudProducts.Application\bin\Debug\net8.0\CrudProducts.Application.pdb
+C:\.NET\CrudProducts.Application\bin\Debug\net8.0\CrudProducts.Core.dll
+C:\.NET\CrudProducts.Application\bin\Debug\net8.0\CrudProducts.Core.pdb
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\CrudProducts.Application.csproj.AssemblyReference.cache
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\CrudProducts.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\CrudProducts.Application.AssemblyInfoInputs.cache
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\CrudProducts.Application.AssemblyInfo.cs
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\CrudProducts.Application.csproj.CoreCompileInputs.cache
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\CrudProd.D3208E0B.Up2Date
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\CrudProducts.Application.dll
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\refint\CrudProducts.Application.dll
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\CrudProducts.Application.pdb
+C:\.NET\CrudProducts.Application\obj\Debug\net8.0\ref\CrudProducts.Application.dll

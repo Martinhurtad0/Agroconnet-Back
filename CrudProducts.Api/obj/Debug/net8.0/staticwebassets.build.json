@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "l/WQzivCfqD7sCCz+yDhTnBZW7Xu/7bzGg+f5JzpIhE=",
+  "Source": "CrudProducts.Api",
+  "BasePath": "_content/CrudProducts.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CrudProducts.Api\\wwwroot",
+      "Source": "CrudProducts.Api",
+      "ContentRoot": "C:\\.NET\\CrudProducts.Api\\wwwroot\\",
+      "BasePath": "_content/CrudProducts.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\.NET\\CrudProducts.Api\\wwwroot\\images\\28eb75fa-18f3-4ae1-8791-4ffee61270ff.png",
+      "SourceId": "CrudProducts.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\.NET\\CrudProducts.Api\\wwwroot\\",
+      "BasePath": "_content/CrudProducts.Api",
+      "RelativePath": "images/28eb75fa-18f3-4ae1-8791-4ffee61270ff.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\28eb75fa-18f3-4ae1-8791-4ffee61270ff.png"
+    }
+  ]
+}
